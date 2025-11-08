@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "cmhgfiy9i0008s33k0uh3pd45",
+      "name": "Avocado Cream",
+      "price": 89,
+      "image": "/smoothies/avocado.jpg",
+      "description": "อะโวคาโดสด นมสด น้ำผึ้ง",
+      "category": "green",
+      "available": true,
+      "createdAt": "2025-11-01T15:20:47.094Z",
+      "updatedAt": "2025-11-01T15:20:47.094Z",
+      "quantity": 3
+    }
+  ],
+  "total": 267,
+  "paymentAmount": 270,
+  "change": 3,
+  "timestamp": "2025-11-03T01:37:57.885Z"
+}
